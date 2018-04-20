@@ -6,7 +6,9 @@ Every Level needs one [[LevelManager]]
 Every Level needs one [[MissionManager]]
 The MissionManager needs to be linked to the LevelManager by dragging and dropping 
 the MissionManager to the corresponding property in the inspector. One [[Mission]] script
-needs to be chosen and placed into the MissionManager.
+needs to be chosen and placed into the MissionManager. Since Missions have their own properties, 
+they first need to be dragged into the inspector become their own component. 
+After that, that component can be added to the MissionManager.
 
 Every Level needs a [[HUDCanvas]]
 The elements of the HUDCanvas in the hierarchy need to be linked to the 
