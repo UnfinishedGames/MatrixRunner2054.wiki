@@ -1,0 +1,1 @@
+The Player is the representation of the player and handles direct input and some aspects of interaction between the player and other actors. It is a prefab found under "actors".
