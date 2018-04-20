@@ -1,0 +1,1 @@
+The Levelmanager is the central manager of many aspects of the game like game modes, movement of entities and so on. It is a prefab under "actors".
