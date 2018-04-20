@@ -14,4 +14,5 @@ in the inspector.
 
 Every Level needs a [[Player]]
 The player needs to be made visible to the LevelManager by dragging & dropping
-the player onto the corresponding property in the inspector 
+the player onto the corresponding property in the inspector. The LevelManager needs to
+be made visible to the Player in the same manner.
