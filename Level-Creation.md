@@ -10,7 +10,8 @@ the MissionManager to the corresponding property in the inspector
 Every Level needs a [[HUDCanvas]]
 The elements of the HUDCanvas in the hierarchy need to be linked to the 
 LevelManager by dragging & dropping from hierarchy to the corresponding properties
-in the inspector.
+in the inspector. The "MissionIndicator" element needs to be made visible to the
+MissionManager in the same manner.
 
 Every Level needs a [[Player]]
 The player needs to be made visible to the LevelManager by dragging & dropping
