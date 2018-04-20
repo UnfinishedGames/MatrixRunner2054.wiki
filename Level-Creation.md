@@ -5,7 +5,7 @@ Every Level needs one [[LevelManager]]
 
 Every Level needs one [[MissionManager]]
 The MissionManager needs to be linked to the LevelManager by dragging and dropping 
-the MissionManager to the corresponding property in the inspector. One Mission script
+the MissionManager to the corresponding property in the inspector. One [[Mission]] script
 needs to be chosen and placed into the MissionManager.
 
 Every Level needs a [[HUDCanvas]]
