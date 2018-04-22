@@ -1,7 +1,9 @@
 A new level (scene) is created thusly:
 
 
-Every Level needs one [[LevelManager]]
+Every Level needs one [[LevelManager]]. The current [[Player]] needs to be linked to the LevelManager 
+after it has been created by dragging and dropping the Player to the corresponding property in 
+the inspector for the LevelManager
 
 Every Level needs one [[MissionManager]]
 The MissionManager needs to be linked to the LevelManager by dragging and dropping 
