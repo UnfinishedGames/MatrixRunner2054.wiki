@@ -6,7 +6,8 @@ Nodes also can contain Actions and Encounters.
 
 **Actions:** To be continued
 
-**Encounters:** To be continued
+**Encounters:** There is a dropdown field in the inspector of the child component "EncounterStub"
+of every Node. The encounter to be used can be chosen here.
 
 Nodes come in different "Ingame Flavours"
 
