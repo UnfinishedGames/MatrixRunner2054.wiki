@@ -28,3 +28,9 @@ Every node has up to four connection to other nodes. Two nodes can be connected 
 both in the hierarchy and then dragging and dropping each into the corresponding property
 on the neighbour node. The Player and other actors on the field have a CurrentNode property.
 At design time this is equal to their starting nodes.
+
+[[ICE]] (Intrusion Countermeasures) are the main obstacle. The prefabs are found unter "Actors"
+and can be dragged and dropped anywhere in the level. Where they appear is governed by their
+CurrentNode property. The LevelManager has an array of countermeasures. It has to have the 
+correct size for all your ICE and everyone needs to be linked to the LevelManager with this 
+array property.
