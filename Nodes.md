@@ -4,21 +4,21 @@ Ho to do that see [[Level Creation]].
 
 Nodes also can contain Actions and Encounters.
 
-Actions: To be continued
+**Actions:** To be continued
 
-Encounters: To be continued
+**Encounters:** To be continued
 
 Nodes come in different "Ingame Flavours"
 
-System Access Node: This is the starting point of a level or a transition point between subnets if 
+**System Access Node:** This is the starting point of a level or a transition point between subnets if 
 a level is bigger.
 
-Subprocessor: Bridges between other nodes. Can contain access restriction measures.
+**Subprocessor:** Bridges between other nodes. Can contain access restriction measures.
 
-Data Store: Contains uesfull data, currency or upgrades.
+**Data Store:** Contains uesfull data, currency or upgrades.
 
-Inout Port: Used to connect in-game to other devices like input terminals. 
+**Inout Port:** Used to connect in-game to other devices like input terminals. 
 In the game context this is used as target for a player winning condition.
 
-Slave Node: Used to connect in-game to other devices like cameras or complete production lines. 
+**Slave Node:** Used to connect in-game to other devices like cameras or complete production lines. 
 In the game context this is used as target for a player winning condition.
