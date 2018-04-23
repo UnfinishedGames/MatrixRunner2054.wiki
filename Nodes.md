@@ -2,9 +2,12 @@ The Nodes are the elements of the playing field that the [[Player]] mainly inter
 Nodes have neighbour Nodes. The game automatically draws a path between neighbouring nodes.
 Ho to do that see [[Level Creation]].
 
-Nodes also can contain Actions and Encounters.
+Nodes also can contain Actions and Encounters
 
-**Actions:** To be continued
+**Actions:** Actions are scripts that have the "SpecificAction" Monobehaviour. They can be found
+in the folder "Scripts/Actions". An Action script needs to be its own Component. Drag it onto
+the inspector of the given Node and release it when hovering between two components. After the 
+script has become a component, drag and drop that component onto the "Action" property.
 
 **Encounters:** There is a dropdown field in the inspector of the child component "EncounterStub"
 of every Node. The encounter to be used can be chosen here.
