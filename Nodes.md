@@ -19,7 +19,7 @@ a level is bigger.
 
 **Subprocessor:** Bridges between other nodes. Can contain access restriction measures.
 
-**Data Store:** Contains uesfull data, currency or upgrades.
+**Data Store:** Contains uesfull data, currency or upgrades and nasty surprises.
 
 **Inout Port:** Used to connect in-game to other devices like input terminals. 
 In the game context this is used as target for a player winning condition.
