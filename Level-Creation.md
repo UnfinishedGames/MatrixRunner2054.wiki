@@ -26,7 +26,7 @@ be made visible to the Player in the same manner.
 [[Nodes]] are placed on the level by dragging them as Prefabs from the "nodes" folder.
 Every node has up to four connection to other nodes. Two nodes can be connected by having 
 both in the hierarchy and then dragging and dropping each into the corresponding property
-on the neighbour node. Alternatively, two nodes can be connected by selecting both in the hierarchy or the scene and pressing "C + RightControl" (in that order!). The Player and other actors on the field have a CurrentNode property.
+on the neighbour node. Alternatively, two nodes can be connected by selecting both in the hierarchy or the scene and pressing the combination "C + RightControl" (press "C" first, hold it and press RCtrl). The Player and other actors on the field have a CurrentNode property.
 At design time this is equal to their starting nodes.
 
 [[ICE]] (Intrusion Countermeasures) are the main obstacle. The prefabs are found unter "Actors"
